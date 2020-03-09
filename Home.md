@@ -6,6 +6,11 @@
 
 # What-is-employee-service
 
+* Loosely-coupled microservice used to implement employee logic
+* Login variations such as admin,  trainer, training site manager, and building site manager
+* Internal storage of Employee information via H2
+* Processes all work orders
+* Uses Restful Api to manage HTTP Requests and Responses
 
 
 
