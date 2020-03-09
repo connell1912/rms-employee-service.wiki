@@ -15,3 +15,4 @@
 
 
 # How-it-works
+![employee](https://cdn.discordapp.com/attachments/686602349652738048/686668407130554516/unknown.png)
