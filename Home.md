@@ -12,6 +12,9 @@
 * Processes all work orders
 * Uses Restful Api to manage HTTP Requests and Responses
 
+# How-it-works
+![employee](https://cdn.discordapp.com/attachments/686602349652738048/686668407130554516/unknown.png)
+
 ## See Others: 
 * [RMS - Meta](https://github.com/connell1912/rms-meta/wiki)
 * [RMS - UI](https://github.com/connell1912/rms-ui/wiki)
@@ -22,8 +25,3 @@
 * [RMS - Batch - Service](https://github.com/connell1912/rms-batch-service/wiki)
 * [RMS - Work - Order - Service](https://github.com/connell1912/rms-work-order-service/wiki)
 * [RMS - Campus - Service](https://github.com/connell1912/rms-campus-service/wiki)
-
-
-
-# How-it-works
-![employee](https://cdn.discordapp.com/attachments/686602349652738048/686668407130554516/unknown.png)
